@@ -1,4 +1,4 @@
-import { FiBookOpen, FiGlobe, FiGrid, FiMessageCircle, FiExternalLink, FiVideo } from 'react-icons/fi'
+import { FiBookOpen, FiGlobe, FiGrid, FiMessageCircle, FiExternalLink, FiVideo, FiGithub } from 'react-icons/fi'
 import { SiBilibili, SiTiktok } from 'react-icons/si'
 import statsData from './stats.json'
 
@@ -153,6 +153,52 @@ export const platforms = [
     badge: '开源',
   },
 ]
+
+/*
+ * 特供启动器：PCL CE 的定制分支，只发给群友和主播使用。
+ * 官方分发只有两个通道——GitHub 仓库，以及 QQ 群 / 详情页。
+ * 其它渠道流出来的都算泄露，页面上要把这句话说清楚。
+ */
+export const launcher = {
+  name: 'PCL-CE-SKY',
+  badge: '特供版',
+  tagline: '专供群友与主播的 PCL CE 定制启动器',
+  desc:
+    '基于 PCL CE 定制的特供版启动器，只在下面两个官方通道分发，供群友和主播使用，不在公开渠道推广。',
+  facts: [
+    { label: '版本类型', value: 'PCL CE 特供版' },
+    { label: '使用对象', value: '群友 · 主播' },
+    { label: '分发通道', value: 'GitHub · QQ 群' },
+  ],
+  notice: '如果你从上述两个通道以外的任何地方拿到了这个启动器，说明已经有人泄露，请勿继续传播。',
+  channels: [
+    {
+      key: 'github',
+      index: '01',
+      name: 'GitHub 下载',
+      tag: '官方通道',
+      desc: '前往 GitHub 仓库获取特供版启动器的最新版本与更新记录。',
+      url: 'https://github.com/skyernovie/PCL-CE-SKY',
+      action: '前往 GitHub',
+      icon: FiGithub,
+      tone: 'grass',
+      variant: 'primary',
+    },
+    {
+      key: 'qq',
+      index: '02',
+      name: 'QQ 群 / 详情页',
+      tag: '官方通道',
+      desc: '加入 QQ 群获取安装包，或访问详情页了解这个特供版本的更多信息。',
+      url: 'https://bomod.cn/pclsky',
+      action: '查看详情',
+      icon: FiMessageCircle,
+      tone: 'gold',
+      variant: 'secondary',
+      extra: { label: '加入 QQ 群', url: 'https://qm.qq.com/q/xa0u5yocV4' },
+    },
+  ],
+}
 
 export const communities = [
   {

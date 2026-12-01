@@ -5,6 +5,7 @@ import Hero from './tz-sections/Hero'
 import Stats from './tz-sections/Stats'
 import Ticker from '../components/Ticker'
 import Videos from './tz-sections/Videos'
+import Launcher from './tz-sections/Launcher'
 import Platforms from './tz-sections/Platforms'
 import Community from './tz-sections/Community'
 import Contact from './tz-sections/Contact'
@@ -52,6 +53,7 @@ export default function TzXyz() {
           <Ticker />
         </div>
         <Videos />
+        <Launcher />
         <Platforms />
         <Community />
         <Contact />

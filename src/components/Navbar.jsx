@@ -11,6 +11,7 @@ import PixelIcon from './ui/PixelIcon'
  */
 const NAV_LINKS = [
   { name: '视频', href: '#tz-video' },
+  { name: '启动器', href: '#tz-launcher' },
   { name: '社区', href: '#tz-community' },
   { name: '联系', href: '#tz-contact' },
 ]
