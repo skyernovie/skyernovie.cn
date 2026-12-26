@@ -1,6 +1,6 @@
 # skyernovie.cn
 
-天真SkyerNovie 的主站（独立仓库 / 独立域名）。主站只有一个页面：他的个人主页，底部另有「页面推荐」入口，指向独立子域名 [gtl.skyernovie.cn](https://gtl.skyernovie.cn/)。
+天真SkyerNovie 的主站（独立仓库 / 独立域名）。主站只有一个页面：他的个人主页。
 
 - 线上地址：[https://skyernovie.cn](https://skyernovie.cn)
 - 仓库地址：[https://github.com/skyernovie/skyernovie.cn](https://github.com/skyernovie/skyernovie.cn)
@@ -12,19 +12,17 @@
 
 | 路径 | 内容 |
 | --- | --- |
-| `/` | 天真主页：头像与简介、数据卡片、精选视频（含在线播放器）、整合包平台外链、粉丝社区、联系方式、页面推荐 |
+| `/` | 天真主页：头像与简介、数据卡片、精选视频（含在线播放器）、特供启动器、整合包平台外链、粉丝社区、联系方式 |
 | `/tz` | 旧地址，直接跳回 `/` |
 | 其它 | 404 页，可一键回主页 |
 
-「页面推荐」指向独立子域名 [gtl.skyernovie.cn](https://gtl.skyernovie.cn/)（GTL 增强核心 · 玩家手册），不占用本站路径。
-
-没有资源下载页，也没有任何指向其它站点的「主站 / 返回上级」入口：整合包只做 MC百科 / CurseForge / Modrinth 的外链导航。
+没有资源下载页，也没有任何指向其它站点的「主站 / 返回上级」入口：整合包只做 MC百科 / CurseForge / Modrinth 的外链导航，特供启动器只给 GitHub 与 QQ 群两个官方通道入口。
 
 主页区块从上到下依次为：
 
 ```
 Hero（首屏）→ Stats（数据卡片）→ Ticker（跑马灯）→ Videos（视频/合集）
-→ Platforms（整合包平台）→ Community（粉丝社区）→ Contact（联系与开源）→ Recommend（页面推荐）
+→ Launcher（特供启动器）→ Platforms（整合包平台）→ Community（粉丝社区）→ Contact（联系与开源）
 ```
 
 ---
@@ -95,7 +93,7 @@ src/
     stats.json            # 粉丝数快照（构建期自动更新，勿手写死）
   pages/
     TzXyz.jsx             # 天真主页（组装各区块）
-    tz-sections/          # Hero / Stats / Videos / Platforms / Community / Contact / Recommend / TdButton
+    tz-sections/          # Hero / Stats / Videos / Launcher / Platforms / Community / Contact / TdButton
   utils/
     gsap.js               # GSAP 单例与动效偏好判断（reduceMotion / coarsePointer）
     useTilt.js            # 卡片 3D 倾斜
@@ -125,10 +123,10 @@ scripts/
 | `videos` | 视频与合集卡片（封面、标题、播放量、外链） |
 | `featuredVideo` | 站长精选在线播放器（封面、B 站嵌入地址、播放量、时长） |
 | `platforms` | 整合包平台卡（MC百科 / CurseForge / Modrinth） |
+| `launcher` | 特供启动器：版本说明、泄露提示、两个官方下载通道 |
 | `communities` | 粉丝社区（QQ 群 / QQ 频道，含满员状态） |
 | `contacts` | 联系方式（B 站 / QQ） |
 | `repo` | 仓库信息与联系邮箱 |
-| `recommendation` | 「页面推荐」卡片：标题、简介、跳转地址、图标 |
 
 ### 常见修改场景
 
@@ -241,17 +239,6 @@ GitHub Pages 是静态托管，深链接刷新会 404。本项目用「404 中�
 | `/` | `TzXyz`（懒加载） | 主页 |
 | `/tz` | `Navigate → /` | 旧地址重定向 |
 | `*` | `NotFound` | 404 页 |
-
----
-
-## GTL 增强核心介绍页
-
-「GTL 增强核心 · 玩家手册」已迁至独立子域名 [gtl.skyernovie.cn](https://gtl.skyernovie.cn/)，由另一位作者制作与维护，内容不在本站仓库中。
-
-本站只负责在主页底部「页面推荐」分栏给出入口：
-
-- 卡片文案与跳转地址在 [`src/data/site.js`](src/data/site.js) 的 `recommendation`；
-- 分栏组件为 [`Recommend.jsx`](src/pages/tz-sections/Recommend.jsx)，以新标签页打开外站。
 
 ---
 
