@@ -4,11 +4,11 @@ import { useToast } from '../../components/ui/Toast'
 import { burstMeteors } from '../../utils/easterEgg'
 
 /*
- * TD 点赞按钮：服务端计数（api.zhcool520.xyz），失败时回落到 localStorage，不会卡住页面。
+ * TD 点赞按钮：服务端计数（td.api.bomod.cn，自建接口），失败时回落到 localStorage，不会卡住页面。
  * 全站计数只负责按钮上的数字；下面的阈值按「自己点过的次数」计算，
  * 跨过阈值时弹对应预设语句，不混用头像彩蛋语录。
  */
-const WORKER_URL = 'https://api.zhcool520.xyz'
+const WORKER_URL = 'https://td.api.bomod.cn'
 
 const MILESTONES = [10, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000, 100000]
 
