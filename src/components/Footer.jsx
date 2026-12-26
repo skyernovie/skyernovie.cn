@@ -39,12 +39,12 @@ export default function Footer() {
         <span className="inline-flex items-center gap-1.5">
           <span className="text-ink/70">友情链接</span>
           <a
-            href="https://www.zhcool.xyz"
+            href="https://bomod.cn"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold tracking-wide text-ink underline-offset-2 transition-colors hover:text-accent hover:underline"
           >
-            WWW.ZHCOOL.XYZ
+            BOMOD.CN
           </a>
         </span>
         <span aria-hidden="true" className="opacity-40">
